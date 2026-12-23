@@ -190,13 +190,13 @@
     </section>
     <section id="contact">
         <h2>Contact</h2>
-        <form id="contactForm">
+        <form id="contactForm" action="https://formspree.io/f/xdkdpony" method="POST">
             <input type="text" id="name" name="name" placeholder="Your Name" required>
             <input type="email" id="email" name="email" placeholder="Your Email" required>
             <textarea id="message" name="message" placeholder="Your Message" required></textarea>
             <button type="submit">Send</button>
         </form>
-        <div id="formMessage"></div>
+        <div id="formMessage" role="status" aria-live="polite"></div>
     </section>
     
     <script src="script.js"></script>
